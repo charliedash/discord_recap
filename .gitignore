@@ -1,0 +1,7 @@
+# Ignore everything (all Discord data folders: Messages/, Activity/, Servers/, etc.)
+*
+
+# ...except the project files
+!.gitignore
+!README.md
+!parse_data.ipynb
